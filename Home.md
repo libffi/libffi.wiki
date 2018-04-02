@@ -12,3 +12,4 @@ Currently accumulating test results:
 | sparc64-unknown-linux-gnu | gcc | 30 | 2018-03-19 | green ||
 | x86_64-pc-linux-gnu | clang | 0 | 2018-03-19 | green ||
 | x86_64-pc-linux-gnu | gcc | 0 | 2018-03-19 | green ||
+| x86_64-w64-cygwin | Visual Studio 12.0 | 0 | 2018-04-10 | fwg ||
