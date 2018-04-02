@@ -15,3 +15,5 @@ Currently accumulating test results:
 | x86_64-pc-linux-gnu | clang | 0 | 2018-03-19 | green ||
 | x86_64-pc-linux-gnu | GCC 7.3.1 20180303 (Red Hat 7.3.1-5) | 0 | 2018-03-19 | green ||
 | x86_64-w64-cygwin | Visual Studio 12.0 | 0 | 2018-04-10 | fwg ||
+
+Many interesting results can be found on the Debian package auto-builder page:  https://buildd.debian.org/status/package.php?p=libffi&suite=experimental
