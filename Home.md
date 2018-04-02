@@ -8,7 +8,7 @@ Currently accumulating test results:
 | Host | Compiler | Fail | Version | Who |
 | ---- | ---- | ---- | ---- | --- | 
 | aarch64-linux-gnu | GCC 7.3.0 | 0 | rc0 | debian |
-| i386-pc-linux-gnu | GCC 7.3.1 | 611 | rc0 | green |
+| i686-linux-gnu | GCC 7.3.0 | 691 | rc0 | debian |
 | moxie-elf | GCC 8.0.1 20180305 (experimental) | 0 | rc0 | green |
 | powerpc64-unknown-linux-gnu | gcc | 0 | 2018-03-19 | green |
 | powerpc64le-linux-gnu | GCC 7.3.0 | 0 | rc0 | debian |
