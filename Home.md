@@ -10,7 +10,7 @@ Currently accumulating test results:
 | aarch64-linux-gnu | GCC 7.3.0 | 0 | rc0 | debian |
 | i686-linux-gnu | GCC 7.3.0 | 691 | rc0 | debian |
 | moxie-elf | GCC 8.0.1 20180305 (experimental) | 0 | rc0 | green |
-| powerpc64-unknown-linux-gnu | gcc | 0 | 2018-03-19 | green |
+| powerpc64-linux-gnu | GCC 7.3.0 | 72 | rc0 | debian |
 | powerpc64le-linux-gnu | GCC 7.3.0 | 0 | rc0 | debian |
 | s390x-ibm-linux-gnu | GCC 7.3.0 | 24 | rc0 | debian |
 | sparc64-unknown-linux-gnu | gcc | 30 | 2018-03-19 | green |
