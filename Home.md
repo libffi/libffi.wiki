@@ -12,6 +12,7 @@ Currently accumulating test results:
 | i686-gnu | GCC 7.3.0 | 688 | rc0 | debian | 
 | i686-linux-gnu | GCC 7.3.0 | 691 | rc0 | debian |
 | mips-linux-gnu | GCC 7.3.0 | 8 | rc0 | debian |
+| mipsel-linux-gnu  GCC 7.3.0 | 8 | rc0 | debian |
 | moxie-elf | GCC 8.0.1 20180305 (experimental) | 0 | rc0 | travis |
 | powerpc64-linux-gnu | GCC 7.3.0 | 72 | rc0 | debian |
 | powerpc64le-linux-gnu | GCC 7.3.0 | 0 | rc0 | debian |
