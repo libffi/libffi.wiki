@@ -16,7 +16,7 @@ Currently accumulating test results:
 | moxie-elf | GCC 8.0.1 20180305 (experimental) | 0 | rc0 | travis |
 | powerpc64-linux-gnu | GCC 7.3.0 | 72 | rc0 | debian |
 | powerpc64le-linux-gnu | GCC 7.3.0 | 0 | rc0 | debian |
-| s390x-ibm-linux-gnu | GCC 7.3.0 | 24 | rc0 | debian |
+| s390x-ibm-linux-gnu | GCC 7.3.0 | 0 | 2018-04-05 | debian |
 | sparc64-unknown-linux-gnu | GCC 7.3.0 | 24 | rc0 | debian |
 | x86_64-pc-linux-gnu | clang | 0 | rc0 | travis |
 | x86_64-pc-linux-gnu | GCC 7.3.1 | 0 | rc0 | travis |
