@@ -1,7 +1,7 @@
 libffi 3.3 release status
 ---------------------------
 
-Release candidate 0 is available for download here: https://github.com/libffi/libffi/releases/download/v3.3-rc0/libffi-3.3-rc0.tar.gz
+Release candidate 1 is available for download here: https://github.com/libffi/libffi/releases/download/v3.3-rc1/libffi-3.3-rc1.tar.gz
 
 Currently accumulating test results:
 
