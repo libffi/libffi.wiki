@@ -9,6 +9,8 @@ Currently accumulating test results:
 | ---- | ---- | ---- | ---- | --- | 
 | aarch64-linux-gnu | GCC 7.3.0 | 0 | rc0 | debian |
 | hppa-linux-gnu | GCC 7.3.0 | 0 | rc0 | debian |
+| i386-pc-solaris2.11 | GCC 6.5.0 | 32-bit: 0 | RC1 | [Michal Nowak](https://github.com/Mno-hime) |
+| i386-pc-solaris2.11 | GCC 6.5.0 | 64-bit: [108](https://github.com/libffi/libffi/issues/525) | RC1 | [Michal Nowak](https://github.com/Mno-hime) |
 | i686-gnu | GCC 7.3.0 | 688 | rc0 | debian | 
 | i686-linux-gnu | GCC 7.3.0 | 691 | rc0 | debian |
 | mips-linux-gnu | GCC 7.3.0 | 8 | rc0 | debian |
